@@ -1,0 +1,11 @@
+@LedgerFlow.API_HostAddress = http://localhost:5009
+
+GET {{LedgerFlow.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LedgerFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
